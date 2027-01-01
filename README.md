@@ -1,7 +1,7 @@
 # AI-Based Medical Image Analysis and Clinical Report Generation System
 
 ## Project Overview
-This project focuses on medical image analysis using Chest X-ray images and their corresponding reports.
+This project focuses on medical image analysis using Chest X-ray images and their corresponding clinical reports. The aim is to prepare medical images and report text for AI-based analysis and clinical report generation.
 
 ## Dataset
 - **Dataset:** IU X-Ray Dataset
@@ -25,9 +25,18 @@ The dataset images are stored locally and are not uploaded to this repository.
 - Preserved anatomical orientation.
 - Created a reproducible image loader.
 
+### Week 03 – Report Text Cleaning and Data Splitting
+- Cleaned the findings and impression sections of medical reports.
+- Preserved negation and uncertainty expressions.
+- Checked important terms in the cleaned reports.
+- Created patient-disjoint training, validation, and testing splits.
+- Checked patient overlap across the splits.
+- Exported aligned image-text pairs and cleaned report examples.
+
 ## Project Files
 - `Medical_Analysis_Week01.ipynb`
 - `Medical_Analysis_Week02.ipynb`
+- `Medical_Analysis_Week03.ipynb`
 
 ## Technologies Used
 - Python
@@ -36,3 +45,5 @@ The dataset images are stored locally and are not uploaded to this repository.
 - Matplotlib
 - PIL (Pillow)
 - Jupyter Notebook
+- Scikit-learn
+
